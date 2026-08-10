@@ -1,0 +1,28 @@
+*{ 
+    font-family: "Poppins", sans-serif; 
+}
+body{ height: 100vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    overflow-y: hidden;
+}
+.btn{ 
+    outline: none; border: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 24px;
+    background-color: rgb(249, 249, 249);
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.8),
+            0 0 10px rgba(0, 0, 0, 0.8);
+}
+.btn:active{
+    outline: none;
+    position: relative; top: 10px; left: 2px;
+    box-shadow: none;
+}

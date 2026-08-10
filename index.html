@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Portafolio Sebastian</title>
+</head>
+
+<body>
+    <!-- Menu Header -->
+    <div class="container-header">
+        <header>
+            <div class="logo">
+                <a href="./img/yo.jpeg">sAt</a>
+            </div>
+            <nav id="nav"> 
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">Inicio</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">Sobre Mi</a></li>
+                    <li><a href="#skills" onclick="seleccionar()">Skills</a></li>
+                    <li><a href="#curriculum" onclick="seleccionar()">curriculum</a></li>
+                    <li><a href="#portfolio" onclick="seleccionar()">Portafolio</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+
+    <section id="inicio" class="inicio">
+        <div class="container-banner">
+            <div class="container-img">
+                <img src="./img/yo.jpeg" alt="foto sebastian">
+            </div>
+            <h1>Sebastian A. Trujillo</h1>
+            <h2>Aprendiz del sena - Desarrollo de software</h2>
+            <div class="redes">
+                <a href="https://www.facebook.com/share/18yGQt9EjV/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://x.com/Sebastian976843" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/sebastian.ayala004?igsh=cGttM254NXc3dTBl" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in" target="_blank"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="sobremi" class="sobremi">
+        <div class="container-section">
+            <h2>Sobre Mí</h2>
+            <p><span>Hola, soy sAt. </span>Soy Aprendiz del sena, adquiriendo conocimientos 
+                sobre el desarrollo de sortware</p>
+        </div>
+
+
+    <div class="fila">
+        <!--Datos personales-->
+        <div class="col">
+            <h3>Datos Personales</h3>
+            <ul>
+                <li>
+                    <strong>Cumpleaños</strong>
+                    19-10-2004
+                </li>
+                <li>
+                    <strong>Teléfono</strong>
+                    +57 321 413 1352
+                </li>
+                <li>
+                    <strong>Email</strong>
+                    sebastianayala004@gmail.com
+                </li>
+                <li>
+                    <strong>Website</strong>
+                    no existe por ahora
+                </li>
+                <li>
+                    <strong>Dirección</strong>
+                    Garzon, Huila, Colombia
+                </li>
+            </ul>
+        </div>
+
+    <div class="col">
+        <h3>Intereses</h3>
+        <div class="container-intereses">
+            <div class="interes">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>Juegos</span>
+        </div>
+        <div class="container-intereses">
+                <div class="interes">
+                <i class="fa-solid fa-volleyball"></i>
+                <span>Deporte</span>
+        </div>
+        <div class="container-intereses">
+                <div class="interes">
+                <i class="fa-solid fa-film"></i>
+                <span>películas</span>
+        </div>
+        <div class="container-intereses">
+                <div class="interes">
+                <i class="fa-solid fa-plane"></i>
+                <span>viajar</span>
+        </div>
+        </div>
+    </div>
+<button>
+    Descargar CV <i class="fa-solid fa-download"></i>
+    <span class="overlay"></span>
+</button>
+</div>
+</section>
+
+<section id="skills" class="skills">
+    <div class="container-section">
+        <h2>Skills</h2>
+        <div class="fila">
+            <!--Technical Skills-->
+            <div class="col">
+                <h3>Technical Skills</h3>
+                <div class="skill">
+                    <span>Javascript</span>
+                    <div class="barra-skill">
+                        <div class="progreso javascript">
+                            <span>75%</span>
+                        </div>
+                    </div>
+            </div>
+            <div class="skill">
+                    <span>HTML &  CSS</span>
+                    <div class="barra-skill">
+                        <div class="progreso htmlcss">
+                            <span>89%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>Photoshop</span>
+                    <div class="barra-skill">
+                        <div class="progreso photoshop">
+                            <span>90%</span>
+                        </div>
+                    </div>
+            </div>
+            <div class="skill">
+                    <span>Wordpress</span>
+                    <div class="barra-skill">
+                        <div class="progreso wordpress">
+                            <span>80%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <span>React</span>
+                    <div class="barra-skill">
+                        <div class="progreso react">
+                            <span>70%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+<!--Professional Skills-->
+    <div class="col">
+        <h3>Professional Skills</h3>
+        <div class="skill">
+            <span>Comunicacion</span>
+            <div class="barra-skill">
+                <div class="progreso comunicacion">
+                    <span>85%</span>
+                </div>
+            </div>
+        </div>
+        <div class="skill">
+            <span>Trabajo en Equipo</span>
+            <div class="barra-skill">
+                <div class="progreso equipo">
+                <span>90%</span>
+            </div>
+        </div>
+    </div>
+    <div class="skill">
+        <span>Creatividad</span>
+        <div class="barra-skill">
+            <div class="progreso creatividad">
+            <span>95%</span>
+        </div>
+    </div>
+    </div>
+    <div class="skill">
+        <span>Dedicacion</span>
+        <div class="barra-skill">
+            <div class="progreso dedicacion">
+            <span>80%</span>
+        </div>
+    </div>
+</div>
+</div>
+</div>
+
+</section>
+
+<section id="curriculum" class="curriculum">
+    <div class="container-section">
+        <h2>Curriculum</h2>
+        <div class="fila">
+            <div class="col izquierda">
+                <h3>Educacion</h3>
+                <div class="item izq">
+                    <h4>Bachiller</h4>
+                    <span class="casa">Simon Bolivar</span>
+                    <span class="fecha">2022 - 2023</span>
+                    <p>Bachiller Académico PROM 2023</p>
+                    <div class="conectori">
+                        <div class="circuloi"></div>
+                    </div>
+                </div>
+                <div class="item izq">
+                    <h4>Aprendiz SENA</h4>
+                    <span class="casa">Centro agroempresarial y desarrollo pecuario del Huila</span>
+                    <span class="fecha">2025 - 2028</span>
+                    <p>en proceso de aprendizaje como Desarrollador de software</p>
+                    <div class="conectori">
+                        <div class="circuloi"></div>
+                    </div>
+                </div>
+                <div class="item izq">
+                    <h4>##############</h4>
+                    <span class="casa">#####</span>
+                    <span class="fecha">#### - ####</span>
+                    <p>######</p>
+                    <div class="conectori">
+                        <div class="circuloi"></div>
+                    </div>
+                </div>
+            </div>
+
+                <div class="col derecha">
+                    <h3>Experiencia de trabajo</h3>
+                    <div class="item der">
+                        <h4>Soldado Regular</h4>
+                        <span class="casa">Fuerza Aeroespacial Colombiana</span>
+                        <span class="fecha">2024 - 2025</span>
+                        <p>Tecnico  en manejo de Caninos Militares K9</p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                        </div>
+                    </div>
+                    <div class="item der">
+                        <h4>##############</h4>
+                        <span class="casa">Nombre compañia</span>
+                        <span class="fecha">#### - ####</span>
+                        <p>######</p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                        </div>
+                    </div>
+                    <div class="item der">
+                        <h4>##############</h4>
+                        <span class="casa">Nombre compañia</span>
+                        <span class="fecha">#### - ####</span>
+                        <p>######</p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--section Portfolio-->
+
+<section id="portfolio" class="portfolio">
+    <div class="container-section">
+        <h2>portfolio</h2>
+        <div class="galeria">
+            <a href="./evidencias/dom/Bateria/index.html" target="_blank"> 
+            <div class="proyecto">
+                <img src="./img/dom1.png" alt="Ejercicio Bateria DOM">
+                <div class="overlay">
+                    <h3>Bateria</h3>
+                    <p>Ejercicio 1 DOM</p>
+                </div>
+            </div>
+        </a>
+            <a href="./evidencias/dom/CambiarColor/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom2.png" alt="Ejercicio Cambiar Color DOM">
+                <div class="overlay">
+                    <h3>Cambiar Color</h3>
+                    <p>Ejercicio 2 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/Carro/index.html" target="_blank"> 
+            <div class="proyecto">
+                <img src="./img/dom3.png" alt="Ejercicio carro DOM ">
+                <div class="overlay">
+                    <h3>Comprar Carro</h3>
+                    <p>Ejercicio 3 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/CarruselImg/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom4.png" alt="Ejercicio Carrusel DOM">
+                <div class="overlay">
+                    <h3>Carrusel de Imagenes</h3>
+                    <p>Ejercicio 4 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/Contador/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom5.png" alt="Ejercicio Contador">
+                <div class="overlay">
+                    <h3>Contador</h3>
+                    <p>Ejercicio 5 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/Cronometro/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom6.png" alt="Ejercicio Cronometro">
+                <div class="overlay">
+                    <h3>Cronometro</h3>
+                    <p>Ejercicio 6 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/Galeria3D/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom7.png" alt="Ejercicio Galeria">
+                <div class="overlay">
+                    <h3>Galeria 3D</h3>
+                    <p>Ejercicio 7 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/InicioSesion/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom8.png" alt="Ejercicio iniciar sesion">
+                <div class="overlay">
+                    <h3>Inicio de Sesion</h3>
+                    <p>Ejercicio 8 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/Mensaje/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom9.png" alt="Ejercicio Mensaje">
+                <div class="overlay">
+                    <h3>Mensaje</h3>
+                    <p>Ejercicio 9 DOM</p>
+                </div>
+            </div>
+        </a>
+        <a href="./evidencias/dom/CursorAnimado/index.html" target="_blank">
+            <div class="proyecto">
+                <img src="./img/dom10.png" alt="Ejercicio Cursor">
+                <div class="overlay">
+                    <h3>Cursor animado</h3>
+                    <p>Ejercicio 10 DOM</p>
+                </div>
+            </div>
+        </a>
+        </div>
+    </div>
+</section>
+
+<!--section contacto-->
+
+<section id="contacto" class="contacto">
+    <div class="container-section">
+        <h2>Contacto</h2>
+        <div class="fila">
+            <!--Formulario-->
+            <div class="col">
+                <input type="text" placeholder="Tu Nombre">
+                <input type="email" placeholder="Numero Telefonico">
+                <input type="text" placeholder="Direccion de Correo">
+                <input type="text" placeholder="Tema">
+                <textarea name="" id="" cols="30" rows="10" placeholder="Tu Mensaje"></textarea>
+                <button>Enviar <i class="fa-solid fa-paper-plane"></i>
+                    <span class="overlay"></span>
+                </button>
+            </div>
+
+            <!--mapa-->
+
+            <div class="col">
+                <img src="./img/ubicacion.png" alt="">
+                <div class="info">
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Garzon, Huila, Colombia
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            Llame: +57 321 413 1352
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            E-mail: Sebastianayala2020@hotmail.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <a href="#inicio" class="arriba">
+        <i class="fa-solid fa-angles-up"></i>
+    </a>
+    <div class="redes">
+        <a href="https://www.facebook.com/share/18yGQt9EjV/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://x.com/Sebastian976843" target="_blank"><i class="fa-brands fa-twitter" ></i></a>
+        <a href="https://www.instagram.com/sebastian.ayala004?igsh=cGttM254NXc3dTBl" target="_blank"><i class="fa-brands fa-instagram" ></i></a>
+        <a href="#" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+</footer>
+<script src="./js/script.js"></script>
+</body>
+</html>
